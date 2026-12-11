@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
 </head>
 <body>
@@ -14,7 +15,6 @@
             </ul>
         </nav>
     </header>
-
     <main>
         <section id="about">
             <h2>About Me</h2>
@@ -22,7 +22,6 @@
             <p>I love to read books, work, play games, spend time with animals, and explore!</p>
             <img src="cap.jpeg" alt="Cute Capybara with an orange on its head">
         </section>
-
         <section id="interests">
             <h2>My Interests</h2>
             <p>Here are a few things I enjoy doing:</p>
@@ -33,9 +32,5 @@
             </ul>
         </section>
     </main>
-
-    <footer>
-        <p>&copy; 2026 Devyn</p>
-    </footer>
 </body>
 </html>
